@@ -1,0 +1,15 @@
+{
+  "title": "Описание функциональных возможностей",
+  "shortDescription": "",
+  "metaDescription": "",
+  "sectionTitle": "Описание функциональных возможностей",
+  "icon": "",
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "weight": 3,
+  "uuid": ""
+}

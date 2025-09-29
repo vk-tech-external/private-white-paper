@@ -1,0 +1,14 @@
+{
+  "title": "Подсистема резервного копирования",
+  "shortDescription": "",
+  "metaDescription": "Подсистема резервного копирования",
+  "sectionTitle": "Подсистема резервного копирования",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "uuid": "8820f15a-cf2a-4c91-a4ef-f2f9811f8f3f"
+}

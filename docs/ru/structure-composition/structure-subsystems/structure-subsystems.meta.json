@@ -1,0 +1,14 @@
+{
+  "title": "Структура {var(system)}, перечень подсистем",
+  "shortDescription": "",
+  "metaDescription": "Структура {var(system)}, перечень подсистем",
+  "sectionTitle": "Структура {var(system)}, перечень подсистем",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "uuid": "a6499dfb-5a86-4b9e-93d9-80326c812c4a"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Основная информация",
+  "shortDescription": "",
+  "metaDescription": "",
+  "sectionTitle": "Основная информация",
+  "icon": "",
+  "weight": 1,
+  "uuid": "69d95f73-4754-42a6-8053-15869bf4e6e9",
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  }
+}

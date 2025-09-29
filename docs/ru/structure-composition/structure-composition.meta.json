@@ -1,0 +1,15 @@
+{
+  "title": "Структура и состав {var(system)}",
+  "shortDescription": "",
+  "metaDescription": "",
+  "sectionTitle": "Структура и состав {var(system)}",
+  "icon": "",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "uuid": "e36565b0-f1e2-427b-b150-8ac37f751c88"
+}

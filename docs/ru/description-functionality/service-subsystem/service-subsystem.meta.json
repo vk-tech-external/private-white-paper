@@ -1,0 +1,14 @@
+{
+  "title": "Подсистема служебных хранилищ",
+  "shortDescription": "",
+  "metaDescription": "Подсистема служебных хранилищ",
+  "sectionTitle": "Подсистема служебных хранилищ",
+  "weight": 11,
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "uuid": "afdbb61d-ce40-472c-aa62-f95d08d6d1dc"
+}

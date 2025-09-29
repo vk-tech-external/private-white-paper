@@ -1,0 +1,14 @@
+{
+  "title": "Назначение",
+  "shortDescription": "",
+  "metaDescription": "Назначение",
+  "sectionTitle": "Назначение",
+  "weight": 3,
+  "uuid": "753e0e4b-3e16-4468-8c25-fb1f97899baa",
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  }
+}

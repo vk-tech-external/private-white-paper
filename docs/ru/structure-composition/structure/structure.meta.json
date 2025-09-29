@@ -1,0 +1,14 @@
+{
+  "title": "Состав",
+  "shortDescription": "",
+  "metaDescription": "Состав",
+  "sectionTitle": "Состав",
+  "weight": 2,
+  "uuid": "330cca51-f360-4e17-9d29-228a9c9e59c9",
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  }
+}

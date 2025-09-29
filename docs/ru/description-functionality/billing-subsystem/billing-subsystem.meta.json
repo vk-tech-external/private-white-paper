@@ -1,0 +1,14 @@
+{
+  "title": "Подсистема тарификации и биллинга",
+  "shortDescription": "",
+  "metaDescription": "Подсистема тарификации и биллинга",
+  "sectionTitle": "Подсистема тарификации и биллинга",
+  "weight": 9,
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "uuid": "1a13555d-e60b-46ab-afb7-3b6792e06ac0"
+}
