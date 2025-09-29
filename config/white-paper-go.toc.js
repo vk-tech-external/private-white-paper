@@ -1,0 +1,19 @@
+export const tableOfContents = [
+    '/ru/basic-informationlevel=+1',
+    '/ru/basic-information/index@level=+2',
+    '/ru/basic-information/purpose@level=+2',
+    '/ru/basic-information/structure-composition@level=+1',
+    '/ru/basic-information/structure-composition/structure@level=+2',
+    '/ru/basic-information/structure-composition/structure-subsystems@level=+2',
+    '/ru/integration-with-external-systems@level=+1',
+    '/ru/consumer-characteristics@level=+1',
+    '/ru/description-functionality@level=+1',
+    '/ru/description-functionality/consumer-subsystem@level=+2',
+    '/ru/description-functionality/administration-subsystem@level=+2',
+    '/ru/description-functionality/compute-subsystem@level=+2',
+    '/ru/description-functionality/storage-subsystem@level=+2',
+    '/ru/description-functionality/network-subsystem@level=+2',
+    '/ru/description-functionality/billing-subsystem@level=+2',
+    '/ru/description-functionality/backup-subsystem@level=+2',
+    '/ru/description-functionality/service-subsystem@level=+2'
+];

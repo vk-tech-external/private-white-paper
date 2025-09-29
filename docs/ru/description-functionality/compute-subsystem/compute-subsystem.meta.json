@@ -1,0 +1,16 @@
+{
+  "title": "Подсистема вычислительных ресурсов",
+  "shortDescription": "",
+  "metaDescription": "Подсистема вычислительных ресурсов",
+  "sectionTitle": "Подсистема вычислительных ресурсов",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "uuid": "5afd55f8-0cd6-468c-97dc-0f7eedd3e8f3",
+  "createdAt": "",
+  "updatedAt": ""
+}

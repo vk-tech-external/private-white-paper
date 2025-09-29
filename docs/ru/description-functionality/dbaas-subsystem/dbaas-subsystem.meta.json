@@ -1,0 +1,15 @@
+{
+  "title": "Подсистема управляемых баз данных",
+  "shortDescription": "",
+  "metaDescription": "Подсистема управляемых баз данных",
+  "sectionTitle": "Подсистема управляемых баз данных",
+  "weight": 6,
+  "build": {
+    "for": [
+      "box"
+    ]
+  },
+  "uuid": "a4b79cf4-514b-47ca-8a32-96c95b6a9399",
+  "createdAt": "",
+  "updatedAt": ""
+}

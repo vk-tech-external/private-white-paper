@@ -1,0 +1,15 @@
+{
+  "title": "Назначение документа",
+  "shortDescription": "",
+  "metaDescription": "Назначение документа",
+  "sectionTitle": "Назначение документа",
+  "weight": 1,
+  "uuid": "94d7dbd5-c550-4abf-9230-59ab42a7ad5c",
+  "build": {
+    "for": [
+      "box"
+    ]
+  },
+  "createdAt": "",
+  "updatedAt": ""
+}

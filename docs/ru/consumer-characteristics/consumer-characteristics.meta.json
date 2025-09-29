@@ -1,0 +1,16 @@
+{
+  "title": "Потребительские характеристики {var(system)}",
+  "shortDescription": "",
+  "metaDescription": "Потребительские характеристики {var(system)}",
+  "sectionTitle": "Потребительские характеристики {var(system)}",
+  "weight": 6,
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "uuid": "e328c887-1e38-4dcd-9aa7-b587b7aafbf9",
+  "createdAt": "",
+  "updatedAt": ""
+}

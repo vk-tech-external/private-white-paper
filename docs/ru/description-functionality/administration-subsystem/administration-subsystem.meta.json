@@ -1,0 +1,16 @@
+{
+  "title": "Подсистема администрирования",
+  "shortDescription": "",
+  "metaDescription": "Подсистема администрирования",
+  "sectionTitle": "Подсистема администрирования",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "uuid": "5bcd6197-f07b-42c6-8e33-23a8af7c5aa7",
+  "createdAt": "",
+  "updatedAt": ""
+}
