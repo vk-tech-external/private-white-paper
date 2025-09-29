@@ -1,0 +1,27 @@
+{
+  "title": "Версия 4.1.1",
+  "shortDescription": "Общее описание Платформы.",
+  "metaDescription": "",
+  "sectionTitle": "Описание Private Cloud",
+  "icon": "",
+  "weight": 0,
+  "uuid": "",
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "documentPath": "http://cloud_platform_4.1.1.hb.ru-msk.vkcloud-storage.ru/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20Private%20Cloud%20v.4.1.1.pdf",
+  "variables": {
+    "company": "ООО «ВК ЦИФРОВЫЕ ТЕХНОЛОГИИ»",
+    "system": "Private Cloud",
+    "sys": "Private Cloud",
+    "sys1": "Платформа",
+    "sys2": "Платформы",
+    "sys3": "Платформе",
+    "sys4": "Платформу",
+    "sys5": "Платформой",
+    "sys6": "Платформе"
+  }
+}

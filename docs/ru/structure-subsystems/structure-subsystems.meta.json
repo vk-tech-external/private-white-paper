@@ -1,0 +1,16 @@
+{
+  "title": "Структура и состав {var(system)}",
+  "shortDescription": "",
+  "metaDescription": "Структура и состав {var(system)}",
+  "sectionTitle": "Структура и состав {var(system)}",
+  "uuid": "",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "createdAt": "",
+  "updatedAt": ""
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Наименование",
+  "shortDescription": "",
+  "metaDescription": "Наименование",
+  "sectionTitle": "Наименование",
+  "weight": 2,
+  "uuid": "",
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "createdAt": "",
+  "updatedAt": ""
+}

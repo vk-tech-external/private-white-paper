@@ -1,0 +1,16 @@
+{
+  "title": "Подсистема потребителя облачных услуг",
+  "shortDescription": "",
+  "metaDescription": "Подсистема потребителя облачных услуг",
+  "sectionTitle": "Подсистема потребителя облачных услуг",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "uuid": "",
+  "createdAt": "",
+  "updatedAt": ""
+}

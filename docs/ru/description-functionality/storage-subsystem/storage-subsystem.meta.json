@@ -1,0 +1,16 @@
+{
+  "title": "Подсистема хранения данных",
+  "shortDescription": "",
+  "metaDescription": "Подсистема хранения данных",
+  "sectionTitle": "Подсистема хранения данных",
+  "weight": 4,
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "uuid": "",
+  "createdAt": "",
+  "updatedAt": ""
+}

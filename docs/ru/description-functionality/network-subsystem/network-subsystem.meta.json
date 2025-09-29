@@ -1,0 +1,16 @@
+{
+  "title": "Сетевая подсистема",
+  "shortDescription": "",
+  "metaDescription": "Сетевая подсистема",
+  "sectionTitle": "Сетевая подсистема",
+  "weight": 5,
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "uuid": "",
+  "createdAt": "",
+  "updatedAt": ""
+}

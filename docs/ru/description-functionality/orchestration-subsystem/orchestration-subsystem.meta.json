@@ -1,0 +1,15 @@
+{
+  "title": "Подсистема облачных приложений Marketplace",
+  "shortDescription": "",
+  "metaDescription": "Подсистема облачных приложений Marketplace",
+  "sectionTitle": "Подсистема облачных приложений Marketplace",
+  "weight": 8,
+  "build": {
+    "for": [
+      "box"
+    ]
+  },
+  "uuid": "",
+  "createdAt": "",
+  "updatedAt": ""
+}

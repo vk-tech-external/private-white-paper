@@ -1,0 +1,16 @@
+{
+  "title": "Назначение",
+  "shortDescription": "",
+  "metaDescription": "Назначение",
+  "sectionTitle": "Назначение",
+  "weight": 3,
+  "uuid": "",
+  "build": {
+    "for": [
+      "box",
+      "go"
+    ]
+  },
+  "createdAt": "",
+  "updatedAt": ""
+}

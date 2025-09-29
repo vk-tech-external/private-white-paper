@@ -1,0 +1,15 @@
+{
+  "title": "Подсистема управляемых контейнеров",
+  "shortDescription": "",
+  "metaDescription": "Подсистема управляемых контейнеров",
+  "sectionTitle": "Подсистема управляемых контейнеров",
+  "weight": 7,
+  "build": {
+    "for": [
+      "box"
+    ]
+  },
+  "uuid": "",
+  "createdAt": "",
+  "updatedAt": ""
+}

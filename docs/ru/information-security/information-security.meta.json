@@ -1,0 +1,15 @@
+{
+  "title": "Обеспечение информационной безопасности",
+  "shortDescription": "",
+  "metaDescription": "Обеспечение информационной безопасности",
+  "sectionTitle": "Обеспечение информационной безопасности",
+  "weight": 4,
+  "build": {
+    "for": [
+      "box"
+    ]
+  },
+  "uuid": "",
+  "createdAt": "",
+  "updatedAt": ""
+}
